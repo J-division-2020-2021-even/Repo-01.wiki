@@ -38,7 +38,7 @@ _Problem definition version 1.1_ - **Design a simple manual controlled , portabl
 
 _Problem definition version 1.2_ - **Design a simple manual controlled, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must not be heavy and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.**
 
-1.3 Identify Functions
+### 1.3 Identify Functions
 |SI No|       FUNCTIONS     |
 |-----|------------------------|
 |  1  |The machine should have wheels|
