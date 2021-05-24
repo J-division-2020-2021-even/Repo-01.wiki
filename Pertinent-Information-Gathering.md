@@ -54,6 +54,18 @@ In recent years a wide range of different types of collaborative robots have hit
 ![](https://content.instructables.com/ORIG/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=813cf1296bd4fd8f2383fd633501cf13)
 
 
+***
+## Resources Used 
+|sl no.| Electronic components used| Mechanical components used |Mechanism/working Principle Identified| links|
+|------|---------------------------|----------------------------|--------------------------------------|------|
+|1|Arduino uno|Robotic gripper|The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D . Robot grippers are the physical interface between a robot arm and the work piece.|.|
+|2| Battery 7,4-12V|End effector|An end effector is a peripheral device that attaches to a robot's wrist, allowing the robot to interact with its task. An end effector is a peripheral device that attaches to a robot's wrist, allowing the robot to interact with its task.|.|
+|3|Power on-off switch| Metal board, rover base|A robot's base is the platform for your scoring apparatus, it can affect how the robot drives, scores, and moves about the field.|.| 
+|4|DC-DC buck converter|Shaft|DC-DC converter that produces an output voltage that is less than its input. |.|
+|5|MG995 server motor|Spring Loaded pick up nozzle|Servos are mainly used on angular or linear position and for specific velocity, and acceleration.primary handling|.|
+|6|L298 Motor driver||Robot drivers use specific software interfaces to control and monitor a specific robot controller, enabling a computer to directly control a robot arm.||
+
+
 
 
 
