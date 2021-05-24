@@ -13,7 +13,7 @@
 |11 |What additional features are you expecting in it?|It should be controlled by mobile application|Function|
 |12 |Will the bottles be filled or empty?|The bottles may be filled or empty|Function|
 |13 |Should the machine be complex or simple?|It should be a simple machine|Objective|
-|14 |Should it be movable?| yes,The machine should be movable|Function|
+|14 |Should it be movable?| Yes,the machine should be movable|Function|
 |15| What all do you want to control through the mobile application?| The movement of the robot. Its rotation and picking and placing of bottles.|Function|
 
 ### 1.1 Identify Clients Objectives
@@ -44,7 +44,7 @@ _Problem definition version 1.2_ - **Design a simple, portable robotic machine,a
 |  1  |The machine should be mobile|
 |  2  |Machine should be controlled by mobile application |
 |  3  |Machine should be adjust to the size of the bottle|
-|  4  |The machine should be specialized in picking bottles,the bottles can be either filled or empty|
+|  4  |The machine should be able to pick bottles,the bottles can be either filled or empty|
 
 _Problem definition version 1.2 _- **Design a simple, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must be light weight and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.The machine should have wheels to move around,adjustable to pick other small objects as well as specialized in picking empty or filled bottles and should be controlled by mobile application.**
 
