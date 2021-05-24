@@ -2,6 +2,9 @@
 The robotic department of an university is required to display to its students, a simple pick and place robot handled by remote or through the mobile 
 so that they get a basic idea of how the pick and place robots are useful and their basic structure and working.
 
+***
+
+
 ### Introduction
 This robotic arm is a four degree of freedom robotic arm capable of picking and placing small objects. With medium-sized links, the robotic arm can fit perfectly on your tabletop, use the clip to attach it to your table. With its help, you can reach to places 'never explored' on your table and get hold of things without moving an inch.
 
@@ -14,6 +17,9 @@ This robotic arm is a four degree of freedom robotic arm capable of picking and 
 
 Conventionally, wireless controlled robots uses circuits, which have a drawback of limited working range, limited frequency range and limited control. Use of mobile phones for robotic control can overcome these limitations. It provides the advantages of robust control, working range as large as the coverage area of the service provider, no interference with other controllers and up to twelve controls.
  Although, the appearance and capabilities of robot vary vastly, all robots share the feature of a mechanical, movables structure under some form of control. The control of robot involves three distant phases: perception, processing, action. Generally, the preceptors are sensors mounted on the robot, processing is done by the on board microcontroller and the task is performed using motors or with some other actuators.
+
+***
+
 
 
 ### Types of Pick and Place Robots
@@ -38,6 +44,11 @@ In recent years a wide range of different types of collaborative robots have hit
 * Guarding and doors with interlocks and safety as required.
 * Bespoke robot gripper (the price may vary depending on how complex your items are to pick up and handle).
 * A basic conveyor.
+
+***
+
+## Image References
+
 
 ![Pick and Place](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/08/featured-image-robotic-arm.jpg)
 ![](https://content.instructables.com/ORIG/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=813cf1296bd4fd8f2383fd633501cf13)
