@@ -116,7 +116,7 @@ Arduino Uno Rev3 Board
 
 
 
-### Citations
+### References
  1. https://www.elprocus.com/pick-n-place-robot/
 1.  https://www.instructables.com/Pick-and-Place-Robotic-Arm/
 1.  https://www.engineersgarage.com/electronic-projects/cell-phone-controlled-pick-and-place-robot/
