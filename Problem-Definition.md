@@ -23,7 +23,7 @@
 |  2  |Machine should be Portable|
 |  3  |Machine Robotic arm should be made of metal alloy|
 |  4  |Machine should be used to pick and place plastic bottles|
-|  5  |Machine should be simple mobile controlled|
+|  5  |Machine should be simple|
 
 _Problem definition version 1.1_ - **Design a simple manual controlled , portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.**
 
