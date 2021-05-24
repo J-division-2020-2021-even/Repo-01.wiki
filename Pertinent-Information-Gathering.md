@@ -58,12 +58,33 @@ In recent years a wide range of different types of collaborative robots have hit
 ## Resources Used 
 |sl no.| Electronic components used| Mechanical components used |Mechanism/working Principle Identified| links|
 |------|---------------------------|----------------------------|--------------------------------------|------|
-|1|Arduino uno|Robotic gripper|The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D . Robot grippers are the physical interface between a robot arm and the work piece.|.|
-|2| Battery 7,4-12V|End effector|An end effector is a peripheral device that attaches to a robot's wrist, allowing the robot to interact with its task. An end effector is a peripheral device that attaches to a robot's wrist, allowing the robot to interact with its task.|.|
-|3|Power on-off switch| Metal board, rover base|A robot's base is the platform for your scoring apparatus, it can affect how the robot drives, scores, and moves about the field.|.| 
-|4|DC-DC buck converter|Shaft|DC-DC converter that produces an output voltage that is less than its input. |.|
-|5|MG995 server motor|Spring Loaded pick up nozzle|Servos are mainly used on angular or linear position and for specific velocity, and acceleration.primary handling|.|
-|6|L298 Motor driver||Robot drivers use specific software interfaces to control and monitor a specific robot controller, enabling a computer to directly control a robot arm.||
+|1|evive<Metal Servo Motor|Bearing|This is a four degree of freedom robotic arm capable of picking and placing small objects. With medium sized links, the robotic arm can fit perfectly on your table top|https://thestempedia.com/project/pick-place-robotic-arm/#Circuit_Diagram|
+|2|USB cable,Breadboard pins,9V battery snap|Easy-to-assemble wooden base,End effector,Rover base|The basic function of a pick and place robot is done by its joints|https://www.elprocus.com/pick-n-place-robot/|
+|3|Arduino Uno R3 board,2 X L293D motor driver IC|Gripper|The arduino board receives the command from the bluetooth module and provides the digital signal|https://www.instructables.com/Arduino-Pick-N-Place-Android-Robot/| 
+|4|Sensor, motor drive, AC servo motor|Spring Loaded pick up nozzle|sophisticated sensor mechanism is used|https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/|
+|5|Aurdino uno,bluetooth module|2 DOF Robot Arm with Gripper and Base|send our command to the robot with our mobile using the Bluetooth connection.|https://create.arduino.cc/projecthub/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06|
+
+## Common components
+### Aurdino kit and uno board
+The DIY Arduino board can be assembled using a series of components that are easily found and likely already available in a maker’s toolbox or engineer’s work space. Maker Portal has put together the components into a kit, which can be found on our site.
+
+Included in the DIY Arduino Kit + Uno Board:
+
+1x ATmega328P-U Microcontroller
+
+1x 16MHz Quartz Crystal Oscillator
+
+2x 22pf Capacitors
+
+1x 20kOhm Resistor
+
+1x RGB LED
+
+1x Mini Breadboard
+
+10x Jumper Wires
+
+Arduino Uno Rev3 Board
 
 
 
