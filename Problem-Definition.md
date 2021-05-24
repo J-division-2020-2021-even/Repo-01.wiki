@@ -47,7 +47,7 @@ _Problem definition version 1.2_ - **Design a simple, portable robotic machine,a
 |  4  |The machine should be able to pick bottles,the bottles can be either filled or empty|
 |  5  |Machines movement,rotation and pick and place action should be controlled through phone application|
 
-_Problem definition version 1.2 _- **Design a simple, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must be light weight and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.The machine should be able to move around,able to pick  empty or filled bottles and whose movement,rotation and pick and place actions hould be controlled by mobile application.**
+_Problem definition version 1.2 _- **Design a simple, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must be light weight and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.The machine should be able to move around,able to pick  empty or filled bottles and whose movement,rotation and pick and place actions should be controlled by mobile application.**
 
 
 
