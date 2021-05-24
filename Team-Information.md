@@ -1,6 +1,6 @@
 
   # Welcome to repository of team 01!
-## Team information
+## Team details
 |sl.no| Student name | Roll no. |
 |-----|--------------|----------|
 |1|Soumya Kulkarni|1065|
