@@ -1,6 +1,6 @@
 |   |Questions|Answers|Objectives/Constraints/Functions|
 |---|---------|-------|--------------------------------|
-| 1 |Should the machine be Automatic/Manual?|It should be manual control|Objective|
+| 1 |Hoew should the machine be considering its weight?|It should be light weight|Objective|
 | 2 |Machine should be fixed or portable?|It should be portable|Objective|
 | 3 |What should be the size of the machine?| Dimensions 1.5ft x 1.5ft x 1.5ft|Constraint|
 | 4 |What should be the cost of the machine?| Within Rs 3500|Constraint|
@@ -19,13 +19,12 @@
 ### 1.1 Identify Clients Objectives
 |SI No|       OBJECTIVES       |
 |-----|------------------------|
-|  1  | Machine should be Manual controlled|
-|  2  |Machine should be Portable|
-|  3  |Machine Robotic arm should be made of metal alloy|
-|  4  |Machine should be used to pick and place plastic bottles|
-|  5  |Machine should be simple|
+|  1  |Machine should be Portable|
+|  2  |Machine Robotic arm should be made of metal alloy|
+|  3  |Machine should be used to pick and place plastic bottles|
+|  4  |Machine should be simple|
 
-_Problem definition version 1.1_ - **Design a simple manual controlled , portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.**
+_Problem definition version 1.1_ - **Design a simple, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.**
 
 ### 1.2 Identify Constraints
 |SI No|       CONSTRAINTS      |
@@ -35,8 +34,9 @@ _Problem definition version 1.1_ - **Design a simple manual controlled , portabl
 |  3  |Machine should have a battery backup of 4 hours|
 |  4  |Machine should be able to pick one bottle at a time|
 |  5  |The bottle should be regular sized 1 litre bisleri|
+|  6  |The machine should be light weight|
 
-_Problem definition version 1.2_ - **Design a simple manual controlled, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must not be heavy and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.**
+_Problem definition version 1.2_ - **Design a simple, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must be lightweight and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.**
 
 ### 1.3 Identify Functions
 |SI No|       FUNCTIONS     |
@@ -46,7 +46,7 @@ _Problem definition version 1.2_ - **Design a simple manual controlled, portable
 |  3  |Machine should be adjustable to pick other small objects|
 |  4  |The machine should be specialized in picking bottles,the  bottles may be filled or empty|
 
-_Problem definition version 1.2 _- **Design a simple manual controlled, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must not be heavy and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.The machine should have wheels to move around,adjustable to pick other small objects as well as specialized in picking empty or filled bottles and should be controlled by mobile application.**
+_Problem definition version 1.2 _- **Design a simple, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must be light weight and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.The machine should have wheels to move around,adjustable to pick other small objects as well as specialized in picking empty or filled bottles and should be controlled by mobile application.**
 
 
 
