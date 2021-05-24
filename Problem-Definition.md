@@ -1,6 +1,6 @@
 |   |Questions|Answers|Objectives/Constraints/Functions|
 |---|---------|-------|--------------------------------|
-| 1 |How should the machine be considering its weight?|It should be light weight|Objective|
+| 1 |How should the machine be considering its weight?|It should be light weight|Constraint|
 | 2 |Machine should be fixed or portable?|It should be portable|Objective|
 | 3 |What should be the size of the machine?| Dimensions 1.5ft x 1.5ft x 1.5ft|Constraint|
 | 4 |What should be the cost of the machine?| Within Rs 3500|Constraint|
@@ -42,11 +42,12 @@ _Problem definition version 1.2_ - **Design a simple, portable robotic machine,a
 |SI No|       FUNCTIONS     |
 |-----|------------------------|
 |  1  |The machine should be mobile|
-|  2  |Machine should be controlled by mobile application |
+|  2  |Machine should be operated by mobile application |
 |  3  |Machine should be adjust to the size of the bottle|
 |  4  |The machine should be able to pick bottles,the bottles can be either filled or empty|
+|  5  |Machines movement,rotation and pick and place action should be controlled through phone application|
 
-_Problem definition version 1.2 _- **Design a simple, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must be light weight and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.The machine should have wheels to move around,adjustable to pick other small objects as well as specialized in picking empty or filled bottles and should be controlled by mobile application.**
+_Problem definition version 1.2 _- **Design a simple, portable robotic machine,able to pick and place plastic bottles whose robotic arm is made of fine metal alloy.The machine must be light weight and whose dimension is 1.5ft x 1.5ft x 1.5ft ,should have capacity to work for 4hours,able to pick one bottle at a time of regular sized 1 litre bisleri bottle and  should not cost more than Rs 3500.The machine should be able to move around,able to pick  empty or filled bottles and whose movement,rotation and pick and place actions hould be controlled by mobile application.**
 
 
 
