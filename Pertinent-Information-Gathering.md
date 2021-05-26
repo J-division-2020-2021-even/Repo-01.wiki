@@ -58,11 +58,11 @@ In recent years a wide range of different types of collaborative robots have hit
 ## Resources Used 
 |sl no.| Electronic components used| Mechanical components used |Mechanism/working Principle Identified| links|
 |------|---------------------------|----------------------------|--------------------------------------|------|
-|1|evive<Metal Servo Motor|Bearing|This is a four degree of freedom robotic arm capable of picking and placing small objects. With medium sized links, the robotic arm can fit perfectly on your table top|https://thestempedia.com/project/pick-place-robotic-arm/#Circuit_Diagram|
-|2|USB cable,Breadboard pins,9V battery snap|Easy-to-assemble wooden base,End effector,Rover base|The basic function of a pick and place robot is done by its joints|https://www.elprocus.com/pick-n-place-robot/|
-|3|Arduino Uno R3 board,2 X L293D motor driver IC|Gripper|The arduino board receives the command from the bluetooth module and provides the digital signal|https://www.instructables.com/Arduino-Pick-N-Place-Android-Robot/| 
-|4|Sensor, motor drive, AC servo motor|Spring Loaded pick up nozzle|sophisticated sensor mechanism is used|https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/|
-|5|Aurdino uno,bluetooth module|2 DOF Robot Arm with Gripper and Base|send our command to the robot with our mobile using the Bluetooth connection.|https://create.arduino.cc/projecthub/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06|
+|1|evive<Metal Servo Motor|Bearing|This is a four degree of freedom robotic arm capable of picking and placing small objects. With medium sized links, the robotic arm can fit perfectly on your table top|[https://thestempedia.com/project/pick-place-robotic-arm][1]/#Circuit_Diagram|
+|2|USB cable,Breadboard pins,9V battery snap|Easy-to-assemble wooden base,End effector,Rover base|The basic function of a pick and place robot is done by its joints|https:[//www.elprocus.com/pick-n-place-robot/][1]|
+|3|Arduino Uno R3 board,2 X L293D motor driver IC|Gripper|The arduino board receives the command from the bluetooth module and provides the digital signal|[https://www.instructables.com/Arduino-Pick-N-Place-Android-Robot/][2]| 
+|4|Sensor, motor drive, AC servo motor|Spring Loaded pick up nozzle|sophisticated sensor mechanism is used|https:[//microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/][8]|
+|5|Aurdino uno,bluetooth module|2 DOF Robot Arm with Gripper and Base|send our command to the robot with our mobile using the Bluetooth connection.|[https://create.arduino.cc/projecthub/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06][10]|
 
 ## Common components
 ### Aurdino kit and uno board
