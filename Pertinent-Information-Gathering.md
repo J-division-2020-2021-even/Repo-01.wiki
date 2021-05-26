@@ -124,10 +124,9 @@ Arduino Uno Rev3 Board
   1. https://youtu.be/lu735ECpGXc
   1. https://youtu.be/FQKscv_od1w
   1. https://youtu.be/AbtSegbV0tw
-  1. https://youtu.be/ew--i5Sx-hU
- https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
- https://thestempedia.com/project/pick-place-robotic-arm/#Circuit_Diagram
- https://create.arduino.cc/projecthub/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
+  1. https://youtu.be/ew--i5Sx-hU /t8.https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
+ 9.https://thestempedia.com/project/pick-place-robotic-arm/#Circuit_Diagram
+ 10.https://create.arduino.cc/projecthub/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
 
 
 
