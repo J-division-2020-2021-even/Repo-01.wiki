@@ -1,4 +1,4 @@
-|### Activity-3:Morphological Chart|
+### Activity-3:Morphological Chart
 |## Serial No.| Sub functions | Means 1|Means 2|means 3|Means 4|
 |-------------|------------|--------|-------|-------|-------|
 |1|sence the bottle |ultra sonic |photoelectric |capacitive |touch sensor|
