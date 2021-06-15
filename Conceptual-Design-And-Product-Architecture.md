@@ -36,7 +36,7 @@ Table 1: List of all identified functions
 ## 2.4.1 Concept design one
 ![pick n place bot](https://user-images.githubusercontent.com/83585967/122023151-e6011400-cde4-11eb-9267-4d3ecc5de7b6.jpg)
 ## 2.4.2 Concept design two
-
+![machine](https://user-images.githubusercontent.com/83585326/122098786-e7572e80-ce2e-11eb-86c1-70120417fb28.jpg)
 ## 2.4.3 Concept design three
 ![rhepnpb](https://user-images.githubusercontent.com/83585967/122024000-adae0580-cde5-11eb-81be-269ee4728b5c.jpeg)
 
