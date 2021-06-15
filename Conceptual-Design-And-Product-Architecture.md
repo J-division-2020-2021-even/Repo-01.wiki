@@ -16,6 +16,8 @@ Table 1: List of all identified functions
 # 2.2 Function Tree
                                                              
 ![Fig.1 Function Tree of Pick and Place robot](https://www.linkpicture.com/q/Function-Tree.jpg)
+# 2.3 Function Clustering
+![Function](https://user-images.githubusercontent.com/83585967/122018919-ed262300-cde0-11eb-87db-790fb1e9d011.jpg)
 
 
 ### Activity-3:Morphological Chart
