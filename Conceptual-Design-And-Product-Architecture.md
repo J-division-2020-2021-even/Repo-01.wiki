@@ -20,7 +20,7 @@ Table 1: List of all identified functions
 ![Function](https://user-images.githubusercontent.com/83585967/122018919-ed262300-cde0-11eb-87db-790fb1e9d011.jpg)
 
 
-### Activity-3:Morphological Chart
+### 2.3. Establishing means- Morphological Chart
 |  Serial No.| Sub functions | Means 1|Means 2|means 3|Means 4|
 |-------------|------------|--------|-------|-------|-------|
 |1|sense the bottle |ultra sonic |photoelectric |capacitive |touch sensor|
