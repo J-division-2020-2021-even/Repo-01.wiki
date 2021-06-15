@@ -9,8 +9,11 @@ Table 1: List of all identified functions
 |5|Taking input signals|
 |6|Mobile controller|
 |7|Mobilization|
+|8|Pick the bottle|
+|9|Place the bottle|
+|10|Low battery indication|
 
 # 2.2 Function Tree
-
-
-
+                                                             
+![Fig.1 Function Tree of Pick and Place robot](https://www.linkpicture.com/q/Function-Tree.jpg)
+                      
