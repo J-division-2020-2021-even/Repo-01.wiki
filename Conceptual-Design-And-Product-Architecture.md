@@ -33,9 +33,11 @@ Table 1: List of all identified functions
 
 # 2.4 Conceptual Designs
 ***
-2.4.1 Concept design one
+## 2.4.1 Concept design one
 ![pick n place bot](https://user-images.githubusercontent.com/83585967/122023151-e6011400-cde4-11eb-9267-4d3ecc5de7b6.jpg)
-2.4.2 Concept design two
+## 2.4.2 Concept design two
+![WhatsApp Image 2021-06-15 at 14 22 37](https://user-images.githubusercontent.com/83585967/122023586-5314a980-cde5-11eb-8aef-621f348dfc31.jpeg)
+## 2.4.3 Concept design three
 
 
                       
