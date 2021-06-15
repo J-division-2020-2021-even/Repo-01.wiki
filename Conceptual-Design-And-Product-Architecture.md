@@ -34,4 +34,6 @@ Table 1: List of all identified functions
 # 2.4 Conceptual Designs
 ***
 2.4.1 Concept design one
+![WhatsApp Image 2021-06-02 at 16 36 56](https://user-images.githubusercontent.com/83585967/122022817-991d3d80-cde4-11eb-8c22-61aee1306b64.jpeg)
+
                       
